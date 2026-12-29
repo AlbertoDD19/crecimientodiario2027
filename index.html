@@ -219,8 +219,8 @@ render=function(){
  const headings=article.querySelectorAll('h4');
  if(headings.length>=6){
   headings[1].insertAdjacentHTML('afterend',renderConcepts(lesson.concepts));
-  headings[2].insertAdjacentHTML('afterend',renderDeepAnalysis(lesson.analysis));
-  headings[4].insertAdjacentHTML('afterend',renderApplication(lesson.application,active));
+  headings[3].insertAdjacentHTML('afterend',renderDeepAnalysis(lesson.analysis));
+  headings[5].insertAdjacentHTML('afterend',renderApplication(lesson.application,active));
  }
 };
 $('printLesson').onclick=()=>window.print();
