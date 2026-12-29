@@ -69,6 +69,10 @@ Las referencias se ofrecen como bibliografía de estudio. Conviene utilizar edic
 
 El progreso de los cuatro bloques se guarda en `localStorage` del navegador. No se envía a GitHub ni a un servidor. La reflexión personal se realiza en papel y no existe diario digital.
 
+## Programa anual
+
+El recorrido temático completo de las 52 semanas está documentado en [`programa-anual-2027.md`](programa-anual-2027.md). Este mapa organiza los cuatro itinerarios y sirve de índice maestro para desarrollar las sesiones diarias.
+
 ## Estado de desarrollo
 
 La aplicación incluye el calendario de 2027, los cuatro bloques diarios en el orden acordado, el itinerario temático anual, la biblioteca y el seguimiento independiente por bloque. El progreso se conserva localmente en el navegador.
