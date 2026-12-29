@@ -8,9 +8,9 @@ Proyecto personal de formación diaria para 2027. Cada jornada mantiene exactame
 2. Pedagogía crítica
 3. Filosofía
 4. Sociedad y política
-5. Cuaderno de reflexión (cierre integrador)
+ 
 
-La plataforma está pensada como un itinerario de estudio, no como una colección de frases motivacionales. Cada bloque propone un concepto, contexto intelectual, preguntas de análisis, lectura y aplicación.
+La plataforma está pensada como un itinerario de estudio, no como una colección de frases motivacionales. Cada bloque propone un eje semanal, un ángulo de estudio diario, contexto intelectual, preguntas de análisis, lectura y aplicación. El recorrido está organizado en 52 semanas y mantiene los cuatro bloques en el mismo orden todos los días.
 
 ## Inicio
 
@@ -67,8 +67,8 @@ Las referencias se ofrecen como bibliografía de estudio. Conviene utilizar edic
 
 ## Uso y privacidad
 
-El progreso y las reflexiones se guardan en `localStorage` del navegador. No se envían a GitHub ni a un servidor. Si borras los datos del navegador o cambias de dispositivo, tendrás que exportarlos manualmente (la exportación aún no está implementada). No guardes aquí información especialmente sensible.
+El progreso de los cuatro bloques se guarda en `localStorage` del navegador. No se envía a GitHub ni a un servidor. La reflexión personal se realiza en papel y no existe diario digital.
 
 ## Estado de desarrollo
 
-La primera versión incluye calendario 2027, cuatro bloques diarios, fichas de estudio, bibliografía, casillas de progreso y diario local. Los temas diarios se organizan mediante un ciclo temático que se profundizará en futuras revisiones; las preguntas y lecturas son orientativas y deben acompañarse de lectura real de las obras.
+La versión actual incluye calendario 2027, cuatro bloques diarios, un itinerario de 52 semanas, fichas de estudio, bibliografía, preguntas de análisis y seguimiento independiente por bloque. Cada tema semanal se trabaja desde siete ángulos (fundamentos, contexto, lectura, aplicación, objeciones, conexiones y síntesis). La lectura sugerida es orientativa: debe acompañarse de consulta real de las obras. La reflexión personal queda fuera de la aplicación y se realiza en papel.
