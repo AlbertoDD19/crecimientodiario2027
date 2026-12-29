@@ -100,4 +100,30 @@ $('calendarToggle').onclick=()=>{$('calendarPanel').classList.toggle('hidden');d
 function drawCalendar(){let names=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];$('monthName').textContent=names[month]+' 2027';let first=new Date(2027,month,1),offset=(first.getDay()+6)%7,total=new Date(2027,month+1,0).getDate(),html=['L','M','X','J','V','S','D'].map(x=>'<div style="text-align:center;font:11px Arial;color:var(--muted)">'+x+'</div>').join('');for(let j=0;j<offset;j++)html+='<button disabled></button>';for(let d=1;d<=total;d++){let date=new Date(2027,month,d,12),k=key(date),complete=pillars.every(p=>done[k+'_'+p.id]);html+='<button class="'+(complete?'done ':'')+(k===key(selected)?'today':'')+'" data-date="'+k+'">'+d+(complete?' ✓':'')+'</button>'}$('calendar').innerHTML=html;document.querySelectorAll('[data-date]').forEach(b=>b.onclick=()=>{selected=safeDate(b.dataset.date);render();drawCalendar()})}
 $('books').innerHTML='<div class="book"><b>Diario para estoicos</b>Ryan Holiday y Stephen Hanselman<br><span class="muted">366 reflexiones. Lectura cotidiana complementaria; se seleccionará la entrada correspondiente a la fecha.</span></div><div class="book"><b>El pequeño libro del estoicismo</b>Jonas Salzgeber<br><span class="muted">Introducción sistemática, principios y ejercicios prácticos para acompañar el itinerario.</span></div><div class="book"><b>Pedagogía del oprimido</b>Paulo Freire<br><span class="muted">Texto central del bloque pedagógico: capítulos I–IV, con lectura secuenciada y relecturas.</span></div><div class="book"><b>Bibliografía filosófica complementaria</b>Platón, Aristóteles, Spinoza, Kant, Arendt, Beauvoir y Camus.<br><span class="muted">Textos originales y ediciones fiables, con referencias por obra y sección.</span></div><div class="book"><b>Bibliografía de pensamiento social</b>Marx, Engels, Gramsci, Rosa Luxemburgo, Angela Davis y Blas Infante.<br><span class="muted">Clásicos del pensamiento social, historia del movimiento obrero, feminismo y andalucismo.</span></div><div class="book"><b>Pedagogía y educación</b>bell hooks, Henry Giroux, Célestin Freinet y Antonio Gramsci.<br><span class="muted">Diálogo, escuela democrática, cultura, poder y práctica docente.</span></div>';
 render();drawCalendar();
-</script></body></html>
+</script>
+<script src="lessons.js"></script>
+<script>
+/* Renderizador de sesiones desarrolladas: el resto del calendario se muestra honestamente como pendiente. */
+render = function(){
+  const i=dayIndex(selected), dateKey=key(selected), lessonSet=window.LESSONS_2027[dateKey];
+  $('date').value=dateKey;
+  $('dateTitle').textContent=fmt(selected);
+  $('weekLabel').textContent='SEMANA '+(weekIndex(i)+1);
+  $('dayTheme').textContent=lessonSet?'Primera semana · sesiones desarrolladas':'Itinerario anual · contenido de esta jornada pendiente de desarrollo';
+  $('count').textContent=Object.keys(done).filter(k=>done[k]).length+'/365';
+  $('percent').textContent=Math.round(Object.keys(done).filter(k=>done[k]).length/365*100)+'%';
+  $('tabs').innerHTML=pillars.map((p,j)=>'<button class="'+(active===j?'active':'')+'" data-tab="'+j+'">'+p.name+'</button>').join('');
+  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{active=+b.dataset.tab;render()});
+  const p=pillars[active], lesson=lessonSet&&lessonSet[active];
+  if(!lesson){
+    $('mainLesson').innerHTML='<div class="kicker">'+p.name+' · BLOQUE '+(active+1)+'</div><h3>'+topic(active,i)+'</h3><div class="boxnote"><b>Sesión pendiente de desarrollo.</b> Esta fecha forma parte del itinerario anual, pero todavía no tiene una lección completa incorporada. No se presenta la ficha temática como si fuera una lectura terminada.</div><p>Las sesiones se incorporarán por lotes, con lectura original, conceptos, contexto, análisis crítico, actividad, aplicación y lectura complementaria guiada.</p>';
+    $('sideLesson').innerHTML='<h4>Estado del programa</h4><p><b>Lecciones completas disponibles:</b><br>1–7 de enero de 2027 · cuatro bloques diarios.</p><p><b>Área:</b><br>'+p.name+'</p><p class="muted">El calendario y el seguimiento siguen disponibles para todo el año.</p>';
+    return;
+  }
+  $('mainLesson').innerHTML='<div class="kicker">'+p.name+' · BLOQUE '+(active+1)+' · SESIÓN COMPLETA</div><h3>'+lesson.title+'</h3><h4>1. Lectura principal</h4><div class="reading"><p>'+lesson.reading+'</p></div><h4>2. Conceptos fundamentales</h4><p>'+lesson.concepts+'</p><h4>3. Contexto histórico e intelectual</h4><p>'+lesson.context+'</p><h4>4. Análisis crítico y límites</h4><p>'+lesson.analysis+'</p><h4>5. Actividad de estudio</h4><p>'+lesson.activity+'</p><h4>6. Aplicación práctica</h4><p>'+lesson.application+'</p><h4>7. Preguntas para tu cuaderno</h4><ol>'+lesson.questions.map(q=>'<li>'+q+'</li>').join('')+'</ol><div class="boxnote"><b>Lectura complementaria guiada:</b><br>'+lesson.complementary+'<br><span class="muted">Consulta la edición que tengas; la referencia es una guía de lectura, no una reproducción del texto.</span></div><div class="check"><input type="checkbox" id="complete" '+(done[dateKey+'_'+p.id]?'checked':'')+'><label for="complete"><b>He trabajado este bloque.</b><br>Marca la sesión cuando hayas completado la lectura y las actividades.</label></div>';
+  $('sideLesson').innerHTML='<h4>Ficha de estudio</h4><p><b>Autores de referencia:</b><br>'+p.authors+'</p><p><b>Itinerario semanal:</b><br>'+weekly[weekIndex(i)%weekly.length][active]+'</p><p><b>Objetivo:</b><br>Comprender, argumentar, cuestionar y aplicar; no memorizar consignas.</p><hr style="border:0;border-top:1px solid var(--line)"><h4>Cómo trabajar la sesión</h4><ul><li>Lee sin prisa la lectura principal.</li><li>Define los conceptos con tus palabras.</li><li>Completa la actividad.</li><li>Responde en papel a las preguntas.</li><li>Consulta la lectura complementaria.</li></ul><p class="muted">Tiempo orientativo: 15–25 minutos por bloque. Puedes distribuir la jornada en varias sesiones.</p>';
+  $('complete').onchange=e=>{done[dateKey+'_'+p.id]=e.target.checked;localStorage.setItem('cd27_done',JSON.stringify(done));renderStats()};
+};
+</script>
+
+</body></html>
