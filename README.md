@@ -77,8 +77,8 @@ El recorrido temático completo de las 52 semanas está documentado en [`program
 
 La aplicación incluye el calendario de 2027, los cuatro bloques diarios en el orden acordado, el itinerario temático anual, la biblioteca y el seguimiento independiente por bloque. El progreso se conserva localmente en el navegador.
 
-**Lecciones completas incorporadas:** del 1 al 7 de enero de 2027, con 28 sesiones (cuatro por día). Cada sesión incluye una lectura didáctica original, conceptos fundamentales, contexto histórico e intelectual, análisis crítico y límites, una actividad, aplicación práctica, preguntas para el cuaderno físico y una lectura complementaria guiada.
+**Lecciones completas incorporadas:** del 1 al 31 de enero de 2027, con 124 sesiones (cuatro por día). Cada sesión incluye una lectura didáctica original, conceptos fundamentales, contexto histórico e intelectual, análisis crítico y límites, una actividad, aplicación práctica, preguntas para el cuaderno físico y una lectura complementaria guiada.
 
-**Resto del calendario:** las fechas posteriores conservan su eje temático, pero se muestran expresamente como pendientes de desarrollo. No se presentan las fichas generales como si fueran lecciones completas. El contenido se ampliará por lotes, priorizando lecturas sustanciales y rigor antes que rellenar el año con textos repetitivos.
+**Resto del calendario:** las fechas posteriores al 31 de enero conservan su eje temático, pero se muestran expresamente como pendientes de desarrollo. No se presentan las fichas generales como si fueran lecciones completas. El contenido se ampliará por lotes, priorizando lecturas sustanciales y rigor antes que rellenar el año con textos repetitivos.
 
 Los textos didácticos de la plataforma son originales. Las referencias a obras protegidas indican qué consultar y cómo leerlo, sin reproducir capítulos completos. La reflexión personal queda fuera de la aplicación y se realiza en papel.
