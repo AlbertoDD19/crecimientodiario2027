@@ -124,6 +124,7 @@ render = function(){
   $('sideLesson').innerHTML='<h4>Ficha de estudio</h4><p><b>Autores de referencia:</b><br>'+p.authors+'</p><p><b>Itinerario semanal:</b><br>'+weekly[weekIndex(i)%weekly.length][active]+'</p><p><b>Objetivo:</b><br>Comprender, argumentar, cuestionar y aplicar; no memorizar consignas.</p><hr style="border:0;border-top:1px solid var(--line)"><h4>Cómo trabajar la sesión</h4><ul><li>Lee sin prisa la lectura principal.</li><li>Define los conceptos con tus palabras.</li><li>Completa la actividad.</li><li>Responde en papel a las preguntas.</li><li>Consulta la lectura complementaria.</li></ul><p class="muted">Tiempo orientativo: 15–25 minutos por bloque. Puedes distribuir la jornada en varias sesiones.</p>';
   $('complete').onchange=e=>{done[dateKey+'_'+p.id]=e.target.checked;localStorage.setItem('cd27_done',JSON.stringify(done));renderStats()};
 };
+render();
 </script>
 
 </body></html>
