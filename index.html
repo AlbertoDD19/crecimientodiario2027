@@ -12,6 +12,13 @@
 .lesson article p{margin:0 0 14px}
 .lesson article h3{line-height:1.2;color:#1b3150}
 .lesson .reading{font-size:1.04rem;line-height:1.85}
+/* Evitar que los apartados impresos queden partidos entre páginas. */
+@media print{
+ #mainLesson h4{break-after:avoid-page;page-break-after:avoid}
+ #mainLesson h4 + p,#mainLesson h4 + .reading,#mainLesson h4 + .concept-list,#mainLesson h4 + ol,#mainLesson .boxnote,#mainLesson .deep-note,#mainLesson .application-steps{break-inside:avoid-page;page-break-inside:avoid}
+ #mainLesson .concept-list li,#mainLesson .application-steps li{break-inside:avoid-page;page-break-inside:avoid}
+ #mainLesson .reading p{orphans:4;widows:4}
+}
 .lesson .reading p:first-letter{font-size:1.35em;font-weight:700;color:var(--green)}
 .study-tools{display:flex;justify-content:flex-end;gap:8px;margin:0 0 10px}
 button.print-btn{background:#fff;border:1px solid #b9c9e2;color:#23456d;font-weight:650}
@@ -218,7 +225,9 @@ render=function(){
  const article=$('mainLesson');
  const headings=article.querySelectorAll('h4');
  if(headings.length>=6){
-  headings[1].insertAdjacentHTML('afterend',renderConcepts(lesson.concepts));
+  /* Sustituye el texto original de conceptos por la lista definida: no se duplica. */
+  const conceptsText=headings[1].nextElementSibling;
+  if(conceptsText && conceptsText.tagName==='P') conceptsText.outerHTML=renderConcepts(lesson.concepts);
   headings[3].insertAdjacentHTML('afterend',renderDeepAnalysis(lesson.analysis));
   headings[5].insertAdjacentHTML('afterend',renderApplication(lesson.application,active));
  }
