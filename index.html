@@ -4,7 +4,38 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#17251f"><title>2027 · Crecimiento diario</title>
 <style>
-:root{--bg:#f4f1e9;--paper:#fffdf8;--ink:#202820;--muted:#69736a;--line:#deded3;--green:#294b3b;--gold:#bd9654;--red:#8a493e;--shadow:0 12px 35px #17251f12}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Georgia,serif}header{background:var(--green);color:#f8f5eb;padding:36px max(22px,calc((100% - 1120px)/2)) 30px}header .eyebrow{letter-spacing:.18em;text-transform:uppercase;font:11px Arial;color:#d4c49c}h1{font-size:clamp(35px,6vw,64px);line-height:1.02;margin:12px 0}header p{max-width:680px;color:#e0e6dc;margin:12px 0 0}.wrap{max-width:1120px;margin:auto;padding:26px 20px 70px}.top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:20px}.datebar,.nav,.tabs{display:flex;gap:8px;align-items:center;flex-wrap:wrap}button,input{font:inherit}button{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:9px 14px;border-radius:8px;cursor:pointer}button:hover{border-color:var(--gold)}button.primary{background:var(--green);color:white;border-color:var(--green)}input[type=date]{padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--paper)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:18px 0}.stat,.card,.panel{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:var(--shadow)}.stat strong{font:28px Arial;color:var(--green);display:block}.stat span{font:12px Arial;color:var(--muted)}.dayhead{display:flex;align-items:end;justify-content:space-between;gap:15px;flex-wrap:wrap}.dayhead h2{font-size:28px;margin:0}.dayhead p{margin:3px 0;color:var(--muted)}.tabs{margin:18px 0}.tabs button.active{background:var(--green);color:white;border-color:var(--green)}.lesson{display:grid;grid-template-columns:1fr 300px;gap:16px}.lesson h3{font-size:23px;margin:0 0 8px}.kicker{font:11px Arial;text-transform:uppercase;letter-spacing:.12em;color:var(--red)}.lesson p{margin:9px 0}.boxnote{background:#f1eee4;border-left:3px solid var(--gold);padding:12px 15px;margin:15px 0}.side h4{margin:0 0 8px}.side ul{padding-left:19px;margin:8px 0}.side li{margin:6px 0}.check{display:flex;gap:10px;align-items:flex-start;margin-top:16px;padding:12px;background:#edf1eb;border-radius:9px}.check input{margin-top:6px;accent-color:var(--green)}.check label{font:14px Arial}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.calendar button{padding:7px 2px;font:12px Arial;min-height:42px}.calendar button.done{background:#dce9dc;border-color:#aac4a8}.calendar button.today{outline:2px solid var(--gold)}.calendar button:disabled{opacity:.3;cursor:default}.sectiontitle{font-size:25px;margin:30px 0 12px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.muted{color:var(--muted)}.pill{font:11px Arial;border:1px solid var(--line);border-radius:30px;padding:4px 9px;color:var(--muted)}.bibliography{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.book{padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}.book b{display:block}.footer{border-top:1px solid var(--line);margin-top:38px;padding-top:16px;color:var(--muted);font:12px Arial}textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:9px;padding:12px;background:#fffefa;font:15px Georgia;resize:vertical}.hidden{display:none}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.lesson{grid-template-columns:1fr}.two,.bibliography{grid-template-columns:1fr}}@media(max-width:480px){.wrap{padding:18px 12px 50px}.grid{gap:7px}.stat{padding:12px}.calendar{gap:3px}.calendar button{min-height:36px}}
+:root{--bg:#f1f6fb;--paper:#ffffff;--ink:#17243a;--muted:#617187;--line:#dce5ef;--green:#176b70;--gold:#f3ad45;--red:#e46d63;--blue:#4169e1;--mint:#dff5ef;--shadow:0 14px 38px #18345b12}*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#f1f6fb 0%,#f8f7ff 55%,#effaf7 100%);color:var(--ink);font:16px/1.72 Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}header{background:linear-gradient(115deg,#145d68 0%,#3156a8 58%,#6656a6 100%);color:#fff;padding:36px max(22px,calc((100% - 1120px)/2)) 30px}header .eyebrow{letter-spacing:.18em;text-transform:uppercase;font:700 11px Arial;color:#d8f4ed}h1{font-size:clamp(35px,6vw,64px);line-height:1.02;margin:12px 0}header p{max-width:680px;color:#e8f2ff;margin:12px 0 0}.wrap{max-width:1120px;margin:auto;padding:26px 20px 70px}.top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:20px}.datebar,.nav,.tabs{display:flex;gap:8px;align-items:center;flex-wrap:wrap}button,input{font:inherit}button{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:9px 14px;border-radius:8px;cursor:pointer}button:hover{border-color:var(--blue);transform:translateY(-1px)}button.primary{background:linear-gradient(110deg,var(--green),var(--blue));color:white;border-color:transparent}input[type=date]{padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--paper)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:18px 0}.stat,.card,.panel{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:var(--shadow)}.stat strong{font:28px Arial;color:var(--green);display:block}.stat span{font:12px Arial;color:var(--muted)}.dayhead{display:flex;align-items:end;justify-content:space-between;gap:15px;flex-wrap:wrap}.dayhead h2{font-size:28px;margin:0}.dayhead p{margin:3px 0;color:var(--muted)}.tabs{margin:18px 0}.tabs button.active{background:linear-gradient(110deg,var(--green),var(--blue));color:white;border-color:transparent}.lesson{display:grid;grid-template-columns:1fr 300px;gap:16px}.lesson h3{font-size:23px;margin:0 0 8px}.kicker{font:11px Arial;text-transform:uppercase;letter-spacing:.12em;color:var(--red)}.lesson p{margin:9px 0}.boxnote{background:#fff7e8;border-left:4px solid var(--gold);padding:12px 15px;margin:15px 0}.side h4{margin:0 0 8px}.side ul{padding-left:19px;margin:8px 0}.side li{margin:6px 0}.check{display:flex;gap:10px;align-items:flex-start;margin-top:16px;padding:12px;background:#edf1eb;border-radius:9px}.check input{margin-top:6px;accent-color:var(--green)}.check label{font:14px Arial}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.calendar button{padding:7px 2px;font:12px Arial;min-height:42px}.calendar button.done{background:#dce9dc;border-color:#aac4a8}.calendar button.today{outline:2px solid var(--gold)}.calendar button:disabled{opacity:.3;cursor:default}.sectiontitle{font-size:25px;margin:30px 0 12px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.muted{color:var(--muted)}.pill{font:11px Arial;border:1px solid var(--line);border-radius:30px;padding:4px 9px;color:var(--muted)}.bibliography{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.book{padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}.book b{display:block}.footer{border-top:1px solid var(--line);margin-top:38px;padding-top:16px;color:var(--muted);font:12px Arial}textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:9px;padding:12px;background:#fffefa;font:15px Georgia;resize:vertical}.hidden{display:none}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.lesson{grid-template-columns:1fr}.two,.bibliography{grid-template-columns:1fr}}@media(max-width:480px){.wrap{padding:18px 12px 50px}.grid{gap:7px}.stat{padding:12px}.calendar{gap:3px}.calendar button{min-height:36px}}
+
+/* Lectura cómoda y exportación A4 */
+.lesson h4{margin:25px 0 8px;color:#245b79;font-size:1.04rem;letter-spacing:.01em}
+.lesson article p,.lesson article li{max-width:78ch}
+.lesson article p{margin:0 0 14px}
+.lesson article h3{line-height:1.2;color:#1b3150}
+.lesson .reading{font-size:1.04rem;line-height:1.85}
+.lesson .reading p:first-letter{font-size:1.35em;font-weight:700;color:var(--green)}
+.study-tools{display:flex;justify-content:flex-end;gap:8px;margin:0 0 10px}
+button.print-btn{background:#fff;border:1px solid #b9c9e2;color:#23456d;font-weight:650}
+.concept-list{padding-left:0;list-style:none;display:grid;gap:9px}
+.concept-list li{padding:11px 14px;background:#eff7fb;border-left:3px solid #4a86c5;border-radius:8px}
+.concept-list strong{color:#174f68}
+.deep-note{background:#edf8f5;border-left:4px solid #36a58b;border-radius:8px;padding:14px 16px;margin:16px 0}
+.deep-note h5{margin:0 0 6px;font-size:1rem;color:#176b70}
+.application-steps{counter-reset:step;list-style:none;padding:0;display:grid;gap:10px}
+.application-steps li{counter-increment:step;padding:12px 14px 12px 48px;position:relative;background:#f2f4ff;border-radius:9px}
+.application-steps li:before{content:counter(step);position:absolute;left:13px;top:11px;width:25px;height:25px;border-radius:50%;background:#4169e1;color:white;text-align:center;line-height:25px;font-weight:700}
+@media print{
+ @page{size:A4 portrait;margin:17mm 16mm 18mm}
+ html,body{background:#fff!important;color:#17243a!important;font:10.5pt/1.55 Georgia,serif!important}
+ body *{visibility:hidden!important}
+ #mainLesson,#mainLesson *{visibility:visible!important}
+ #mainLesson{position:absolute!important;left:0!important;top:0!important;width:100%!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
+ #mainLesson h3{font-size:19pt!important;margin:0 0 12pt!important}
+ #mainLesson h4{font-size:12pt!important;break-after:avoid;margin:15pt 0 5pt!important}
+ #mainLesson p,#mainLesson li{orphans:3;widows:3}
+ #mainLesson .check{display:none!important}
+ .study-tools,header,.top,.grid,.dayhead,.tabs,#sideLesson,.footer{display:none!important}
+ .boxnote,.deep-note,.concept-list li,.application-steps li{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
 </style></head>
 <body>
 <header><div class="eyebrow">Itinerario anual de formación · 2027</div><h1>Crecer cada día.</h1><p>365 jornadas de estudio: estoicismo, pedagogía crítica, filosofía y sociedad. Cuatro bloques diarios para pensar con rigor, comprender el mundo y actuar con conciencia.</p></header>
@@ -15,7 +46,7 @@
 <section id="libraryPanel" class="panel hidden"><h2>Biblioteca de formación</h2><p class="muted">Lecturas de referencia. Los fragmentos se consultan en los libros originales; la plataforma propone páginas, capítulos y preguntas, no reproduce obras protegidas.</p><div class="bibliography" id="books"></div></section>
 <div class="dayhead"><div><h2 id="dateTitle">1 de enero de 2027</h2><p id="dayTheme"></p></div><span class="pill" id="weekLabel">SEMANA 1</span></div>
 <div class="tabs" id="tabs"></div>
-<div class="lesson"><article class="card" id="mainLesson"></article><aside class="card side" id="sideLesson"></aside></div>
+<div class="study-tools"><button class="print-btn" id="printLesson" type="button">↓ Imprimir / guardar PDF A4</button></div><div class="lesson"><article class="card" id="mainLesson"></article><aside class="card side" id="sideLesson"></aside></div>
 <div class="footer">CRECIMIENTO DIARIO 2027 · Formación personal, pensamiento crítico y compromiso. El progreso se almacena únicamente en el almacenamiento local de este navegador.</div>
 </main>
 <script>
@@ -127,4 +158,71 @@ render = function(){
 render();
 </script>
 
-</body></html>
+
+<script>
+/* Capa de lectura guiada y exportación de la sesión a papel. */
+const conceptDefinitions={
+ "filosofía práctica":"Reflexión que examina cómo vivir y actuar; no se limita a describir ideas, sino que orienta decisiones razonadas.",
+ "juicio":"Valoración o interpretación que hacemos de una situación; puede ser revisada a la luz de nuevas razones.",
+ "virtud":"Disposición estable para actuar bien, formada mediante juicio, práctica y hábitos.",
+ "prohairesis":"En Epicteto, capacidad racional de elección y orientación moral; aquello desde lo que asentimos y decidimos.",
+ "educación bancaria":"Metáfora de Freire para una enseñanza que trata al alumnado como receptor pasivo de contenidos depositados.",
+ "educación problematizadora":"Propuesta educativa que convierte la realidad en objeto de investigación compartida y promueve comprensión crítica.",
+ "diálogo":"Intercambio en el que las personas escuchan, argumentan y revisan ideas; no es solo hablar por turnos.",
+ "praxis":"Unidad de reflexión y acción orientada a comprender y transformar una realidad.",
+ "mayéutica":"Práctica de preguntas que ayuda a examinar ideas y descubrir contradicciones o supuestos.",
+ "argumento":"Conjunto de razones (premisas) que pretende justificar una conclusión.",
+ "premisa":"Afirmación que funciona como razón dentro de un argumento.",
+ "conclusión":"Afirmación que las razones de un argumento intentan sostener.",
+ "falibilismo":"Reconocimiento de que nuestras creencias pueden ser erróneas y deben permanecer abiertas a revisión.",
+ "estructura":"Conjunto relativamente estable de relaciones e instituciones que condicionan las oportunidades y acciones.",
+ "agencia":"Capacidad de las personas y grupos para actuar, decidir e influir en sus circunstancias.",
+ "ideología":"Conjunto de ideas y representaciones que interpreta el mundo; puede legitimar o cuestionar relaciones de poder.",
+ "hegemonía":"Dirección cultural y política mediante la que un grupo logra que su visión del mundo alcance aceptación social.",
+ "clase social":"Posición en las relaciones de producción, propiedad y control de recursos; no se reduce a ingresos individuales.",
+ "reproducción social":"Procesos por los que se sostienen y transmiten la vida, la fuerza de trabajo y las relaciones sociales."
+};
+function definitionFor(term){
+ const k=term.trim().toLowerCase();
+ if(conceptDefinitions[k])return conceptDefinitions[k];
+ const known=Object.entries(conceptDefinitions).find(([name])=>k.includes(name)||name.includes(k));
+ if(known)return known[1];
+ return "Idea clave de esta sesión. Para dominarla, identifica qué fenómeno nombra, cómo se relaciona con la tesis estudiada y qué ejemplo permitiría distinguirla de conceptos próximos.";
+}
+function renderConcepts(raw){
+ return '<ul class="concept-list">'+raw.split(/;(?=\s*[A-ZÁÉÍÓÚ])/).map(part=>{
+  const s=part.trim(); if(!s)return '';
+  const ix=s.indexOf(':');
+  if(ix>0)return '<li><strong>'+s.slice(0,ix).trim()+':</strong> '+s.slice(ix+1).trim()+'</li>';
+  const bits=s.split(/\s*—\s*/);const term=bits[0];
+  return '<li><strong>'+term+':</strong> '+(bits[1]||definitionFor(term))+'</li>';
+ }).join('')+'</ul>';
+}
+function renderDeepAnalysis(text){
+ return '<p>'+text+'</p><div class="deep-note"><h5>Cómo someter la idea a examen</h5><p><b>Supuestos:</b> ¿qué da por sentado esta explicación? ¿Qué condiciones tendrían que cumplirse para que fuera válida?</p><p><b>Alcance:</b> ¿en qué situaciones ayuda a comprender y en cuáles explica poco? Evita convertir una idea útil en una regla universal.</p><p><b>Objeción:</b> formula la crítica más sólida que podría hacer alguien informado que discrepa. Después comprueba si la tesis puede responderla sin cambiar de significado.</p><p><b>Balance:</b> distingue qué aporta, qué deja sin resolver y qué evidencia necesitarías para decidir si resulta convincente.</p></div>';
+}
+function renderApplication(text,area){
+ const examples=[
+ "Prueba a separar el hecho de la interpretación, elegir una respuesta deliberada y revisar después sus consecuencias. No busques controlar el resultado: evalúa la calidad de tu decisión y si has actuado con justicia.",
+ "Llévalo a una situación educativa concreta: explicita el propósito, escucha las voces implicadas, conecta la experiencia con conocimientos rigurosos y revisa qué ha aprendido realmente el grupo.",
+ "Aplícalo a una decisión cotidiana: define el problema, identifica las razones que estás usando, considera una objeción y decide qué cambiarías si apareciera nueva información.",
+ "Aplícalo a un asunto social: identifica actores, intereses, instituciones y condiciones materiales; contrasta fuentes y distingue una acción individual de los cambios que requieren organización colectiva."
+ ];
+ return '<p>'+text+'</p><h5>Una forma de llevarlo a la práctica</h5><ol class="application-steps"><li><b>Observa:</b> describe una situación concreta sin empezar por juzgarla.</li><li><b>Interpreta:</b> conecta lo ocurrido con el concepto de la sesión y explica por qué encaja.</li><li><b>Decide:</b> formula una acción pequeña, realista y coherente con lo aprendido. Señala qué depende de ti y qué necesita cooperación.</li><li><b>Revisa:</b> después de ponerla en práctica, valora qué cambió, qué obstáculo apareció y qué ajustarías.</li></ol><div class="deep-note"><h5>Ejemplo de transferencia</h5><p>'+examples[area]+'</p></div>';
+}
+const originalRender=render;
+render=function(){
+ originalRender();
+ const dateKey=key(selected), set=window.LESSONS_2027&&window.LESSONS_2027[dateKey], lesson=set&&set[active];
+ if(!lesson)return;
+ const article=$('mainLesson');
+ const headings=article.querySelectorAll('h4');
+ if(headings.length>=6){
+  headings[1].insertAdjacentHTML('afterend',renderConcepts(lesson.concepts));
+  headings[2].insertAdjacentHTML('afterend',renderDeepAnalysis(lesson.analysis));
+  headings[4].insertAdjacentHTML('afterend',renderApplication(lesson.application,active));
+ }
+};
+$('printLesson').onclick=()=>window.print();
+render();
+</script></body></html>
